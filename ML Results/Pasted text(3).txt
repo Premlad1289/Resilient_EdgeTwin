@@ -1,0 +1,865 @@
+01:15:12.133 -> 
+01:15:12.133 -> ================================================
+01:15:12.133 -> EDGE AI MODE
+01:15:12.133 -> ------------------------------------------------
+01:15:12.133 -> Motor current       : -0.2 mA
+01:15:12.133 -> External temperature: 25.1 C
+01:15:12.133 -> Humidity            : 74.7 %
+01:15:12.133 -> Vibration RMS       : 0.0123 g
+01:15:12.133 -> Vibration Peak      : 0.0557 g
+01:15:12.180 -> MPU errors          : 0
+01:15:12.180 -> 
+01:15:12.180 -> Virtual winding temp: 26.26 C
+01:15:12.180 -> Virtual confidence  : 77 %
+01:15:12.180 -> 
+01:15:12.180 -> AI PREDICTION       : NORMAL
+01:15:12.180 -> MOTOR HEALTH        : HEALTHY
+01:15:12.180 -> Health score        : 100 %
+01:15:12.180 -> 
+01:15:12.180 -> Explanation:
+01:15:12.180 -> Vibration pattern is within learned normal range.
+01:15:12.180 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:12.180 -> ================================================
+01:15:13.766 -> 
+01:15:13.766 -> ================================================
+01:15:13.766 -> EDGE AI MODE
+01:15:13.766 -> ------------------------------------------------
+01:15:13.813 -> Motor current       : 0.0 mA
+01:15:13.813 -> External temperature: 25.1 C
+01:15:13.813 -> Humidity            : 74.7 %
+01:15:13.813 -> Vibration RMS       : 0.0311 g
+01:15:13.813 -> Vibration Peak      : 0.1511 g
+01:15:13.813 -> MPU errors          : 0
+01:15:13.813 -> 
+01:15:13.813 -> Virtual winding temp: 26.28 C
+01:15:13.813 -> Virtual confidence  : 92 %
+01:15:13.813 -> 
+01:15:13.813 -> AI PREDICTION       : NORMAL
+01:15:13.813 -> MOTOR HEALTH        : HEALTHY
+01:15:13.813 -> Health score        : 100 %
+01:15:13.813 -> 
+01:15:13.813 -> Explanation:
+01:15:13.813 -> Vibration pattern is within learned normal range.
+01:15:13.813 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:13.813 -> ================================================
+01:15:15.452 -> 
+01:15:15.452 -> ================================================
+01:15:15.452 -> EDGE AI MODE
+01:15:15.452 -> ------------------------------------------------
+01:15:15.452 -> Motor current       : -0.2 mA
+01:15:15.452 -> External temperature: 25.1 C
+01:15:15.452 -> Humidity            : 74.7 %
+01:15:15.452 -> Vibration RMS       : 0.0077 g
+01:15:15.452 -> Vibration Peak      : 0.0170 g
+01:15:15.452 -> MPU errors          : 0
+01:15:15.499 -> 
+01:15:15.499 -> Virtual winding temp: 26.30 C
+01:15:15.499 -> Virtual confidence  : 77 %
+01:15:15.499 -> 
+01:15:15.499 -> AI PREDICTION       : NORMAL
+01:15:15.499 -> MOTOR HEALTH        : HEALTHY
+01:15:15.499 -> Health score        : 100 %
+01:15:15.499 -> 
+01:15:15.499 -> Explanation:
+01:15:15.499 -> Vibration pattern is within learned normal range.
+01:15:15.499 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:15.499 -> ================================================
+01:15:17.096 -> 
+01:15:17.096 -> ================================================
+01:15:17.096 -> EDGE AI MODE
+01:15:17.096 -> ------------------------------------------------
+01:15:17.096 -> Motor current       : 0.0 mA
+01:15:17.096 -> External temperature: 25.1 C
+01:15:17.096 -> Humidity            : 74.7 %
+01:15:17.096 -> Vibration RMS       : 0.0248 g
+01:15:17.096 -> Vibration Peak      : 0.0791 g
+01:15:17.142 -> MPU errors          : 0
+01:15:17.142 -> 
+01:15:17.142 -> Virtual winding temp: 26.33 C
+01:15:17.142 -> Virtual confidence  : 92 %
+01:15:17.142 -> 
+01:15:17.142 -> AI PREDICTION       : NORMAL
+01:15:17.142 -> MOTOR HEALTH        : HEALTHY
+01:15:17.142 -> Health score        : 100 %
+01:15:17.142 -> 
+01:15:17.142 -> Explanation:
+01:15:17.142 -> Vibration pattern is within learned normal range.
+01:15:17.142 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:17.142 -> ================================================
+01:15:18.788 -> 
+01:15:18.788 -> ================================================
+01:15:18.788 -> EDGE AI MODE
+01:15:18.788 -> ------------------------------------------------
+01:15:18.788 -> Motor current       : 2.1 mA
+01:15:18.788 -> External temperature: 25.1 C
+01:15:18.788 -> Humidity            : 74.7 %
+01:15:18.788 -> Vibration RMS       : 0.0366 g
+01:15:18.788 -> Vibration Peak      : 0.1475 g
+01:15:18.788 -> MPU errors          : 0
+01:15:18.788 -> 
+01:15:18.788 -> Virtual winding temp: 26.35 C
+01:15:18.788 -> Virtual confidence  : 92 %
+01:15:18.788 -> 
+01:15:18.788 -> AI PREDICTION       : NORMAL
+01:15:18.788 -> MOTOR HEALTH        : HEALTHY
+01:15:18.788 -> Health score        : 100 %
+01:15:18.788 -> 
+01:15:18.788 -> Explanation:
+01:15:18.788 -> Vibration pattern is within learned normal range.
+01:15:18.836 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:18.836 -> ================================================
+01:15:20.426 -> 
+01:15:20.426 -> ================================================
+01:15:20.426 -> EDGE AI MODE
+01:15:20.426 -> ------------------------------------------------
+01:15:20.426 -> Motor current       : 0.0 mA
+01:15:20.426 -> External temperature: 25.1 C
+01:15:20.426 -> Humidity            : 74.7 %
+01:15:20.426 -> Vibration RMS       : 0.0628 g
+01:15:20.426 -> Vibration Peak      : 0.2078 g
+01:15:20.426 -> MPU errors          : 0
+01:15:20.426 -> 
+01:15:20.426 -> Virtual winding temp: 26.37 C
+01:15:20.426 -> Virtual confidence  : 92 %
+01:15:20.426 -> 
+01:15:20.426 -> AI PREDICTION       : NORMAL
+01:15:20.426 -> MOTOR HEALTH        : HEALTHY
+01:15:20.473 -> Health score        : 100 %
+01:15:20.473 -> 
+01:15:20.473 -> Explanation:
+01:15:20.473 -> Vibration pattern is within learned normal range.
+01:15:20.473 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:20.473 -> ================================================
+01:15:22.065 -> 
+01:15:22.065 -> ================================================
+01:15:22.111 -> EDGE AI MODE
+01:15:22.111 -> ------------------------------------------------
+01:15:22.111 -> Motor current       : 703.7 mA
+01:15:22.111 -> External temperature: 25.1 C
+01:15:22.111 -> Humidity            : 74.8 %
+01:15:22.111 -> Vibration RMS       : 0.0561 g
+01:15:22.111 -> Vibration Peak      : 0.2252 g
+01:15:22.111 -> MPU errors          : 0
+01:15:22.111 -> 
+01:15:22.111 -> Virtual winding temp: 33.69 C
+01:15:22.111 -> Virtual confidence  : 92 %
+01:15:22.111 -> 
+01:15:22.111 -> AI PREDICTION       : NORMAL
+01:15:22.111 -> MOTOR HEALTH        : HEALTHY
+01:15:22.111 -> Health score        : 100 %
+01:15:22.111 -> 
+01:15:22.111 -> Explanation:
+01:15:22.111 -> Vibration pattern is within learned normal range.
+01:15:22.111 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:22.111 -> ================================================
+01:15:23.757 -> 
+01:15:23.757 -> ================================================
+01:15:23.757 -> EDGE AI MODE
+01:15:23.757 -> ------------------------------------------------
+01:15:23.757 -> Motor current       : 419.1 mA
+01:15:23.757 -> External temperature: 25.1 C
+01:15:23.804 -> Humidity            : 74.8 %
+01:15:23.804 -> Vibration RMS       : 0.2280 g
+01:15:23.804 -> Vibration Peak      : 0.9456 g
+01:15:23.804 -> MPU errors          : 15
+01:15:23.804 -> 
+01:15:23.804 -> Virtual winding temp: 29.31 C
+01:15:23.804 -> Virtual confidence  : 92 %
+01:15:23.804 -> 
+01:15:23.804 -> AI PREDICTION       : ABNORMAL
+01:15:23.804 -> MOTOR HEALTH        : WARNING
+01:15:23.804 -> Health score        : 35 %
+01:15:23.804 -> 
+01:15:23.804 -> Explanation:
+01:15:23.804 -> High vibration RMS detected.
+01:15:23.804 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:23.804 -> ================================================
+01:15:25.734 -> 
+01:15:25.734 -> ================================================
+01:15:25.734 -> EDGE AI MODE
+01:15:25.734 -> ------------------------------------------------
+01:15:25.734 -> Motor current       : 0.0 mA
+01:15:25.734 -> External temperature: 25.1 C
+01:15:25.734 -> Humidity            : 74.8 %
+01:15:25.734 -> Vibration RMS       : 0.1746 g
+01:15:25.734 -> Vibration Peak      : 0.9844 g
+01:15:25.734 -> MPU errors          : 9
+01:15:25.734 -> 
+01:15:25.734 -> Virtual winding temp: 26.43 C
+01:15:25.734 -> Virtual confidence  : 92 %
+01:15:25.781 -> 
+01:15:25.781 -> AI PREDICTION       : ABNORMAL
+01:15:25.781 -> MOTOR HEALTH        : WARNING
+01:15:25.781 -> Health score        : 52 %
+01:15:25.781 -> 
+01:15:25.781 -> Explanation:
+01:15:25.781 -> High vibration peak detected.
+01:15:25.781 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:25.781 -> ================================================
+01:15:27.376 -> 
+01:15:27.376 -> ================================================
+01:15:27.376 -> EDGE AI MODE
+01:15:27.376 -> ------------------------------------------------
+01:15:27.376 -> Motor current       : 948.8 mA
+01:15:27.376 -> External temperature: 25.1 C
+01:15:27.376 -> Humidity            : 74.8 %
+01:15:27.376 -> Vibration RMS       : 0.0208 g
+01:15:27.376 -> Vibration Peak      : 0.0581 g
+01:15:27.376 -> MPU errors          : 0
+01:15:27.423 -> 
+01:15:27.423 -> Virtual winding temp: 39.12 C
+01:15:27.423 -> Virtual confidence  : 92 %
+01:15:27.423 -> 
+01:15:27.423 -> AI PREDICTION       : NORMAL
+01:15:27.423 -> MOTOR HEALTH        : HEALTHY
+01:15:27.423 -> Health score        : 100 %
+01:15:27.423 -> 
+01:15:27.423 -> Explanation:
+01:15:27.423 -> Vibration pattern is within learned normal range.
+01:15:27.423 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:27.423 -> ================================================
+01:15:29.109 -> 
+01:15:29.109 -> ================================================
+01:15:29.109 -> EDGE AI MODE
+01:15:29.109 -> ------------------------------------------------
+01:15:29.109 -> Motor current       : 527.1 mA
+01:15:29.109 -> External temperature: 25.1 C
+01:15:29.109 -> Humidity            : 74.9 %
+01:15:29.109 -> Vibration RMS       : 0.0735 g
+01:15:29.109 -> Vibration Peak      : 0.3173 g
+01:15:29.109 -> MPU errors          : 2
+01:15:29.109 -> 
+01:15:29.109 -> Virtual winding temp: 30.81 C
+01:15:29.109 -> Virtual confidence  : 92 %
+01:15:29.109 -> 
+01:15:29.109 -> AI PREDICTION       : NORMAL
+01:15:29.109 -> MOTOR HEALTH        : HEALTHY
+01:15:29.109 -> Health score        : 96 %
+01:15:29.156 -> 
+01:15:29.156 -> Explanation:
+01:15:29.156 -> Vibration pattern is within learned normal range.
+01:15:29.156 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:29.156 -> ================================================
+01:15:30.837 -> 
+01:15:30.837 -> ================================================
+01:15:30.837 -> EDGE AI MODE
+01:15:30.837 -> ------------------------------------------------
+01:15:30.837 -> Motor current       : 298.7 mA
+01:15:30.837 -> External temperature: 25.1 C
+01:15:30.837 -> Humidity            : 74.9 %
+01:15:30.837 -> Vibration RMS       : 0.1494 g
+01:15:30.837 -> Vibration Peak      : 0.6587 g
+01:15:30.837 -> MPU errors          : 9
+01:15:30.837 -> 
+01:15:30.837 -> Virtual winding temp: 28.12 C
+01:15:30.837 -> Virtual confidence  : 92 %
+01:15:30.884 -> 
+01:15:30.884 -> AI PREDICTION       : ABNORMAL
+01:15:30.884 -> MOTOR HEALTH        : WARNING
+01:15:30.884 -> Health score        : 52 %
+01:15:30.884 -> 
+01:15:30.884 -> Explanation:
+01:15:30.884 -> High vibration peak detected.
+01:15:30.884 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:30.884 -> ================================================
+01:15:32.714 -> 
+01:15:32.714 -> ================================================
+01:15:32.714 -> EDGE AI MODE
+01:15:32.714 -> ------------------------------------------------
+01:15:32.714 -> Motor current       : 402.6 mA
+01:15:32.714 -> External temperature: 25.1 C
+01:15:32.714 -> Humidity            : 74.9 %
+01:15:32.714 -> Vibration RMS       : 0.2397 g
+01:15:32.714 -> Vibration Peak      : 0.9374 g
+01:15:32.714 -> MPU errors          : 14
+01:15:32.714 -> 
+01:15:32.714 -> Virtual winding temp: 29.22 C
+01:15:32.714 -> Virtual confidence  : 92 %
+01:15:32.714 -> 
+01:15:32.714 -> AI PREDICTION       : ABNORMAL
+01:15:32.714 -> MOTOR HEALTH        : WARNING
+01:15:32.714 -> Health score        : 35 %
+01:15:32.714 -> 
+01:15:32.714 -> Explanation:
+01:15:32.714 -> High vibration RMS detected.
+01:15:32.714 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:32.761 -> ================================================
+01:15:34.450 -> 
+01:15:34.450 -> ================================================
+01:15:34.450 -> EDGE AI MODE
+01:15:34.450 -> ------------------------------------------------
+01:15:34.450 -> Motor current       : 0.0 mA
+01:15:34.450 -> External temperature: 25.1 C
+01:15:34.450 -> Humidity            : 74.9 %
+01:15:34.450 -> Vibration RMS       : 0.2194 g
+01:15:34.450 -> Vibration Peak      : 0.9999 g
+01:15:34.450 -> MPU errors          : 4
+01:15:34.450 -> 
+01:15:34.450 -> Virtual winding temp: 26.54 C
+01:15:34.450 -> Virtual confidence  : 92 %
+01:15:34.450 -> 
+01:15:34.450 -> AI PREDICTION       : ABNORMAL
+01:15:34.450 -> MOTOR HEALTH        : WARNING
+01:15:34.450 -> Health score        : 47 %
+01:15:34.450 -> 
+01:15:34.450 -> Explanation:
+01:15:34.450 -> High vibration RMS detected.
+01:15:34.497 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:34.497 -> ================================================
+01:15:36.091 -> 
+01:15:36.091 -> ================================================
+01:15:36.091 -> EDGE AI MODE
+01:15:36.091 -> ------------------------------------------------
+01:15:36.091 -> Motor current       : 727.6 mA
+01:15:36.138 -> External temperature: 25.1 C
+01:15:36.138 -> Humidity            : 74.9 %
+01:15:36.138 -> Vibration RMS       : 0.1060 g
+01:15:36.138 -> Vibration Peak      : 0.5447 g
+01:15:36.138 -> MPU errors          : 0
+01:15:36.138 -> 
+01:15:36.138 -> Virtual winding temp: 34.32 C
+01:15:36.138 -> Virtual confidence  : 92 %
+01:15:36.138 -> 
+01:15:36.138 -> AI PREDICTION       : NORMAL
+01:15:36.138 -> MOTOR HEALTH        : HEALTHY
+01:15:36.138 -> Health score        : 70 %
+01:15:36.138 -> 
+01:15:36.138 -> Explanation:
+01:15:36.138 -> Vibration pattern is within learned normal range.
+01:15:36.138 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:36.138 -> ================================================
+01:15:37.781 -> 
+01:15:37.781 -> ================================================
+01:15:37.781 -> EDGE AI MODE
+01:15:37.828 -> ------------------------------------------------
+01:15:37.828 -> Motor current       : 0.0 mA
+01:15:37.828 -> External temperature: 25.1 C
+01:15:37.828 -> Humidity            : 74.9 %
+01:15:37.828 -> Vibration RMS       : 0.0627 g
+01:15:37.828 -> Vibration Peak      : 0.5569 g
+01:15:37.828 -> MPU errors          : 2
+01:15:37.828 -> 
+01:15:37.828 -> Virtual winding temp: 26.58 C
+01:15:37.828 -> Virtual confidence  : 92 %
+01:15:37.828 -> 
+01:15:37.828 -> AI PREDICTION       : NORMAL
+01:15:37.828 -> MOTOR HEALTH        : HEALTHY
+01:15:37.828 -> Health score        : 86 %
+01:15:37.828 -> 
+01:15:37.828 -> Explanation:
+01:15:37.828 -> Vibration pattern is within learned normal range.
+01:15:37.828 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:37.828 -> ================================================
+01:15:39.703 -> 
+01:15:39.703 -> ================================================
+01:15:39.703 -> EDGE AI MODE
+01:15:39.703 -> ------------------------------------------------
+01:15:39.703 -> Motor current       : 498.0 mA
+01:15:39.749 -> External temperature: 25.0 C
+01:15:39.749 -> Humidity            : 74.9 %
+01:15:39.749 -> Vibration RMS       : 0.2110 g
+01:15:39.749 -> Vibration Peak      : 0.8270 g
+01:15:39.749 -> MPU errors          : 7
+01:15:39.749 -> 
+01:15:39.749 -> Virtual winding temp: 30.43 C
+01:15:39.749 -> Virtual confidence  : 92 %
+01:15:39.749 -> 
+01:15:39.749 -> AI PREDICTION       : ABNORMAL
+01:15:39.749 -> MOTOR HEALTH        : WARNING
+01:15:39.749 -> Health score        : 41 %
+01:15:39.749 -> 
+01:15:39.749 -> Explanation:
+01:15:39.749 -> High vibration RMS detected.
+01:15:39.749 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:39.749 -> ================================================
+01:15:41.339 -> 
+01:15:41.339 -> ================================================
+01:15:41.385 -> EDGE AI MODE
+01:15:41.385 -> ------------------------------------------------
+01:15:41.385 -> Motor current       : 0.0 mA
+01:15:41.385 -> External temperature: 25.0 C
+01:15:41.385 -> Humidity            : 74.9 %
+01:15:41.385 -> Vibration RMS       : 0.0244 g
+01:15:41.385 -> Vibration Peak      : 0.0884 g
+01:15:41.385 -> MPU errors          : 0
+01:15:41.385 -> 
+01:15:41.385 -> Virtual winding temp: 26.53 C
+01:15:41.385 -> Virtual confidence  : 92 %
+01:15:41.385 -> 
+01:15:41.385 -> AI PREDICTION       : NORMAL
+01:15:41.385 -> MOTOR HEALTH        : HEALTHY
+01:15:41.385 -> Health score        : 100 %
+01:15:41.385 -> 
+01:15:41.385 -> Explanation:
+01:15:41.385 -> Vibration pattern is within learned normal range.
+01:15:41.385 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:41.432 -> ================================================
+01:15:43.026 -> 
+01:15:43.026 -> ================================================
+01:15:43.026 -> EDGE AI MODE
+01:15:43.026 -> ------------------------------------------------
+01:15:43.026 -> Motor current       : 626.6 mA
+01:15:43.026 -> External temperature: 25.0 C
+01:15:43.026 -> Humidity            : 74.9 %
+01:15:43.026 -> Vibration RMS       : 0.0162 g
+01:15:43.072 -> Vibration Peak      : 0.0696 g
+01:15:43.072 -> MPU errors          : 0
+01:15:43.072 -> 
+01:15:43.072 -> Virtual winding temp: 32.46 C
+01:15:43.072 -> Virtual confidence  : 92 %
+01:15:43.072 -> 
+01:15:43.072 -> AI PREDICTION       : NORMAL
+01:15:43.072 -> MOTOR HEALTH        : HEALTHY
+01:15:43.072 -> Health score        : 100 %
+01:15:43.072 -> 
+01:15:43.072 -> Explanation:
+01:15:43.072 -> Vibration pattern is within learned normal range.
+01:15:43.072 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:43.072 -> ================================================
+01:15:44.950 -> 
+01:15:44.950 -> ================================================
+01:15:44.950 -> EDGE AI MODE
+01:15:44.998 -> ------------------------------------------------
+01:15:44.998 -> Motor current       : 398.9 mA
+01:15:44.998 -> External temperature: 25.0 C
+01:15:44.998 -> Humidity            : 74.9 %
+01:15:44.998 -> Vibration RMS       : 0.1797 g
+01:15:44.998 -> Vibration Peak      : 0.8749 g
+01:15:44.998 -> MPU errors          : 12
+01:15:44.998 -> 
+01:15:44.998 -> Virtual winding temp: 29.23 C
+01:15:44.998 -> Virtual confidence  : 92 %
+01:15:44.998 -> 
+01:15:44.998 -> AI PREDICTION       : ABNORMAL
+01:15:44.998 -> MOTOR HEALTH        : WARNING
+01:15:44.998 -> Health score        : 50 %
+01:15:44.998 -> 
+01:15:44.998 -> Explanation:
+01:15:44.998 -> High vibration peak detected.
+01:15:44.998 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:44.998 -> ================================================
+01:15:46.783 -> 
+01:15:46.783 -> ================================================
+01:15:46.783 -> EDGE AI MODE
+01:15:46.783 -> ------------------------------------------------
+01:15:46.783 -> Motor current       : 495.4 mA
+01:15:46.783 -> External temperature: 25.0 C
+01:15:46.783 -> Humidity            : 74.9 %
+01:15:46.783 -> Vibration RMS       : 0.1738 g
+01:15:46.783 -> Vibration Peak      : 0.8749 g
+01:15:46.783 -> MPU errors          : 10
+01:15:46.831 -> 
+01:15:46.831 -> Virtual winding temp: 30.48 C
+01:15:46.831 -> Virtual confidence  : 92 %
+01:15:46.831 -> 
+01:15:46.831 -> AI PREDICTION       : ABNORMAL
+01:15:46.831 -> MOTOR HEALTH        : WARNING
+01:15:46.831 -> Health score        : 50 %
+01:15:46.831 -> 
+01:15:46.831 -> Explanation:
+01:15:46.831 -> High vibration peak detected.
+01:15:46.831 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:46.831 -> ================================================
+01:15:48.665 -> 
+01:15:48.665 -> ================================================
+01:15:48.665 -> EDGE AI MODE
+01:15:48.665 -> ------------------------------------------------
+01:15:48.665 -> Motor current       : 365.9 mA
+01:15:48.665 -> External temperature: 25.0 C
+01:15:48.665 -> Humidity            : 74.9 %
+01:15:48.665 -> Vibration RMS       : 0.1529 g
+01:15:48.712 -> Vibration Peak      : 0.8124 g
+01:15:48.712 -> MPU errors          : 10
+01:15:48.712 -> 
+01:15:48.712 -> Virtual winding temp: 28.91 C
+01:15:48.712 -> Virtual confidence  : 92 %
+01:15:48.712 -> 
+01:15:48.712 -> AI PREDICTION       : ABNORMAL
+01:15:48.712 -> MOTOR HEALTH        : WARNING
+01:15:48.712 -> Health score        : 50 %
+01:15:48.712 -> 
+01:15:48.712 -> Explanation:
+01:15:48.712 -> High vibration peak detected.
+01:15:48.712 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:48.712 -> ================================================
+01:15:50.543 -> 
+01:15:50.543 -> ================================================
+01:15:50.543 -> EDGE AI MODE
+01:15:50.543 -> ------------------------------------------------
+01:15:50.543 -> Motor current       : 543.9 mA
+01:15:50.543 -> External temperature: 25.0 C
+01:15:50.543 -> Humidity            : 74.9 %
+01:15:50.543 -> Vibration RMS       : 0.0936 g
+01:15:50.543 -> Vibration Peak      : 0.5961 g
+01:15:50.543 -> MPU errors          : 7
+01:15:50.543 -> 
+01:15:50.543 -> Virtual winding temp: 31.22 C
+01:15:50.543 -> Virtual confidence  : 92 %
+01:15:50.543 -> 
+01:15:50.543 -> AI PREDICTION       : NORMAL
+01:15:50.591 -> MOTOR HEALTH        : HEALTHY
+01:15:50.591 -> Health score        : 76 %
+01:15:50.591 -> 
+01:15:50.591 -> Explanation:
+01:15:50.591 -> Vibration pattern is within learned normal range.
+01:15:50.591 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:50.591 -> ================================================
+01:15:52.326 -> 
+01:15:52.326 -> ================================================
+01:15:52.326 -> EDGE AI MODE
+01:15:52.326 -> ------------------------------------------------
+01:15:52.326 -> Motor current       : 545.6 mA
+01:15:52.326 -> External temperature: 25.0 C
+01:15:52.326 -> Humidity            : 74.9 %
+01:15:52.326 -> Vibration RMS       : 0.0940 g
+01:15:52.326 -> Vibration Peak      : 0.8749 g
+01:15:52.373 -> MPU errors          : 7
+01:15:52.373 -> 
+01:15:52.373 -> Virtual winding temp: 31.27 C
+01:15:52.373 -> Virtual confidence  : 92 %
+01:15:52.373 -> 
+01:15:52.373 -> AI PREDICTION       : NORMAL
+01:15:52.373 -> MOTOR HEALTH        : HEALTHY
+01:15:52.373 -> Health score        : 76 %
+01:15:52.373 -> 
+01:15:52.373 -> Explanation:
+01:15:52.373 -> Vibration pattern is within learned normal range.
+01:15:52.373 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:52.373 -> ================================================
+01:15:54.023 -> 
+01:15:54.023 -> ================================================
+01:15:54.071 -> EDGE AI MODE
+01:15:54.071 -> ------------------------------------------------
+01:15:54.071 -> Motor current       : 0.0 mA
+01:15:54.071 -> External temperature: 25.0 C
+01:15:54.071 -> Humidity            : 75.0 %
+01:15:54.071 -> Vibration RMS       : 0.0195 g
+01:15:54.071 -> Vibration Peak      : 0.1370 g
+01:15:54.071 -> MPU errors          : 5
+01:15:54.071 -> 
+01:15:54.071 -> Virtual winding temp: 26.68 C
+01:15:54.071 -> Virtual confidence  : 92 %
+01:15:54.071 -> 
+01:15:54.071 -> AI PREDICTION       : NORMAL
+01:15:54.071 -> MOTOR HEALTH        : HEALTHY
+01:15:54.071 -> Health score        : 90 %
+01:15:54.071 -> 
+01:15:54.071 -> Explanation:
+01:15:54.071 -> Vibration pattern is within learned normal range.
+01:15:54.071 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:54.071 -> ================================================
+01:15:55.672 -> 
+01:15:55.672 -> ================================================
+01:15:55.672 -> EDGE AI MODE
+01:15:55.719 -> ------------------------------------------------
+01:15:55.719 -> Motor current       : 0.2 mA
+01:15:55.719 -> External temperature: 25.0 C
+01:15:55.719 -> Humidity            : 75.0 %
+01:15:55.719 -> Vibration RMS       : 0.0283 g
+01:15:55.719 -> Vibration Peak      : 0.1610 g
+01:15:55.719 -> MPU errors          : 0
+01:15:55.719 -> 
+01:15:55.719 -> Virtual winding temp: 26.70 C
+01:15:55.719 -> Virtual confidence  : 92 %
+01:15:55.719 -> 
+01:15:55.719 -> AI PREDICTION       : NORMAL
+01:15:55.719 -> MOTOR HEALTH        : HEALTHY
+01:15:55.719 -> Health score        : 100 %
+01:15:55.719 -> 
+01:15:55.719 -> Explanation:
+01:15:55.719 -> Vibration pattern is within learned normal range.
+01:15:55.719 -> Virtual sensor status: STANDBY / CROSS-CHECK
+01:15:55.719 -> ================================================
+01:15:57.273 -> 
+01:15:57.273 -> ================================================
+01:15:57.273 -> ⚠ MPU6050 SENSOR FAILURE
+01:15:57.273 -> ------------------------------------------------
+01:15:57.319 -> Valid MPU samples : 24
+01:15:57.319 -> MPU errors        : 76
+01:15:57.319 -> 
+01:15:57.319 -> REAL VIBRATION SENSOR: OFFLINE
+01:15:57.319 -> VIRTUAL SENSOR      : ACTIVE
+01:15:57.319 -> 
+01:15:57.319 -> Estimated winding temperature: 26.72 C
+01:15:57.319 -> Virtual sensor confidence    : 92 %
+01:15:57.319 -> System health                 : 90 %
+01:15:57.319 -> Condition: SAFE - continued operation
+01:15:57.319 -> 
+01:15:57.319 -> Explainability:
+01:15:57.319 -> MPU data unavailable.
+01:15:57.319 -> Motor monitoring continues using
+01:15:57.319 -> current + external temperature +
+01:15:57.319 -> humidity + operating history.
+01:15:57.319 -> ================================================
+01:15:58.826 -> 
+01:15:58.826 -> ================================================
+01:15:58.826 -> ⚠ MPU6050 SENSOR FAILURE
+01:15:58.826 -> ------------------------------------------------
+01:15:58.826 -> Valid MPU samples : 0
+01:15:58.826 -> MPU errors        : 100
+01:15:58.826 -> 
+01:15:58.826 -> REAL VIBRATION SENSOR: OFFLINE
+01:15:58.826 -> VIRTUAL SENSOR      : ACTIVE
+01:15:58.872 -> 
+01:15:58.872 -> Estimated winding temperature: 26.74 C
+01:15:58.872 -> Virtual sensor confidence    : 92 %
+01:15:58.872 -> System health                 : 90 %
+01:15:58.872 -> Condition: SAFE - continued operation
+01:15:58.872 -> 
+01:15:58.872 -> Explainability:
+01:15:58.872 -> MPU data unavailable.
+01:15:58.872 -> Motor monitoring continues using
+01:15:58.872 -> current + external temperature +
+01:15:58.872 -> humidity + operating history.
+01:15:58.872 -> ================================================
+01:16:00.380 -> 
+01:16:00.380 -> ================================================
+01:16:00.427 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:00.427 -> ------------------------------------------------
+01:16:00.427 -> Valid MPU samples : 0
+01:16:00.427 -> MPU errors        : 100
+01:16:00.427 -> 
+01:16:00.427 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:00.427 -> VIRTUAL SENSOR      : ACTIVE
+01:16:00.427 -> 
+01:16:00.427 -> Estimated winding temperature: 26.76 C
+01:16:00.427 -> Virtual sensor confidence    : 92 %
+01:16:00.427 -> System health                 : 90 %
+01:16:00.427 -> Condition: SAFE - continued operation
+01:16:00.427 -> 
+01:16:00.427 -> Explainability:
+01:16:00.427 -> MPU data unavailable.
+01:16:00.427 -> Motor monitoring continues using
+01:16:00.427 -> current + external temperature +
+01:16:00.427 -> humidity + operating history.
+01:16:00.427 -> ================================================
+01:16:01.937 -> 
+01:16:01.937 -> ================================================
+01:16:01.937 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:01.937 -> ------------------------------------------------
+01:16:01.937 -> Valid MPU samples : 0
+01:16:01.937 -> MPU errors        : 100
+01:16:01.984 -> 
+01:16:01.984 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:01.984 -> VIRTUAL SENSOR      : ACTIVE
+01:16:01.984 -> 
+01:16:01.984 -> Estimated winding temperature: 26.78 C
+01:16:01.984 -> Virtual sensor confidence    : 92 %
+01:16:01.984 -> System health                 : 90 %
+01:16:01.984 -> Condition: SAFE - continued operation
+01:16:01.984 -> 
+01:16:01.984 -> Explainability:
+01:16:01.984 -> MPU data unavailable.
+01:16:01.984 -> Motor monitoring continues using
+01:16:01.984 -> current + external temperature +
+01:16:01.984 -> humidity + operating history.
+01:16:01.984 -> ================================================
+01:16:03.535 -> 
+01:16:03.535 -> ================================================
+01:16:03.535 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:03.535 -> ------------------------------------------------
+01:16:03.535 -> Valid MPU samples : 0
+01:16:03.535 -> MPU errors        : 100
+01:16:03.535 -> 
+01:16:03.535 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:03.535 -> VIRTUAL SENSOR      : ACTIVE
+01:16:03.535 -> 
+01:16:03.535 -> Estimated winding temperature: 26.80 C
+01:16:03.535 -> Virtual sensor confidence    : 77 %
+01:16:03.535 -> System health                 : 90 %
+01:16:03.535 -> Condition: SAFE - continued operation
+01:16:03.535 -> 
+01:16:03.535 -> Explainability:
+01:16:03.535 -> MPU data unavailable.
+01:16:03.535 -> Motor monitoring continues using
+01:16:03.535 -> current + external temperature +
+01:16:03.582 -> humidity + operating history.
+01:16:03.582 -> ================================================
+01:16:05.044 -> 
+01:16:05.044 -> ================================================
+01:16:05.044 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:05.092 -> ------------------------------------------------
+01:16:05.092 -> Valid MPU samples : 0
+01:16:05.092 -> MPU errors        : 100
+01:16:05.092 -> 
+01:16:05.092 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:05.092 -> VIRTUAL SENSOR      : ACTIVE
+01:16:05.092 -> 
+01:16:05.092 -> Estimated winding temperature: 31.62 C
+01:16:05.092 -> Virtual sensor confidence    : 92 %
+01:16:05.092 -> System health                 : 90 %
+01:16:05.092 -> Condition: SAFE - continued operation
+01:16:05.092 -> 
+01:16:05.092 -> Explainability:
+01:16:05.092 -> MPU data unavailable.
+01:16:05.092 -> Motor monitoring continues using
+01:16:05.092 -> current + external temperature +
+01:16:05.092 -> humidity + operating history.
+01:16:05.092 -> ================================================
+01:16:06.646 -> 
+01:16:06.646 -> ================================================
+01:16:06.646 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:06.646 -> ------------------------------------------------
+01:16:06.646 -> Valid MPU samples : 0
+01:16:06.646 -> MPU errors        : 100
+01:16:06.646 -> 
+01:16:06.646 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:06.646 -> VIRTUAL SENSOR      : ACTIVE
+01:16:06.646 -> 
+01:16:06.646 -> Estimated winding temperature: 28.81 C
+01:16:06.646 -> Virtual sensor confidence    : 92 %
+01:16:06.646 -> System health                 : 90 %
+01:16:06.646 -> Condition: SAFE - continued operation
+01:16:06.646 -> 
+01:16:06.646 -> Explainability:
+01:16:06.646 -> MPU data unavailable.
+01:16:06.646 -> Motor monitoring continues using
+01:16:06.693 -> current + external temperature +
+01:16:06.693 -> humidity + operating history.
+01:16:06.693 -> ================================================
+01:16:08.201 -> 
+01:16:08.201 -> ================================================
+01:16:08.201 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:08.201 -> ------------------------------------------------
+01:16:08.201 -> Valid MPU samples : 0
+01:16:08.201 -> MPU errors        : 100
+01:16:08.201 -> 
+01:16:08.201 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:08.201 -> VIRTUAL SENSOR      : ACTIVE
+01:16:08.201 -> 
+01:16:08.201 -> Estimated winding temperature: 31.45 C
+01:16:08.201 -> Virtual sensor confidence    : 92 %
+01:16:08.201 -> System health                 : 90 %
+01:16:08.201 -> Condition: SAFE - continued operation
+01:16:08.201 -> 
+01:16:08.201 -> Explainability:
+01:16:08.201 -> MPU data unavailable.
+01:16:08.201 -> Motor monitoring continues using
+01:16:08.201 -> current + external temperature +
+01:16:08.201 -> humidity + operating history.
+01:16:08.201 -> ================================================
+01:16:09.748 -> 
+01:16:09.748 -> ================================================
+01:16:09.748 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:09.748 -> ------------------------------------------------
+01:16:09.748 -> Valid MPU samples : 0
+01:16:09.748 -> MPU errors        : 100
+01:16:09.748 -> 
+01:16:09.748 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:09.748 -> VIRTUAL SENSOR      : ACTIVE
+01:16:09.748 -> 
+01:16:09.748 -> Estimated winding temperature: 30.04 C
+01:16:09.748 -> Virtual sensor confidence    : 92 %
+01:16:09.795 -> System health                 : 90 %
+01:16:09.795 -> Condition: SAFE - continued operation
+01:16:09.795 -> 
+01:16:09.795 -> Explainability:
+01:16:09.795 -> MPU data unavailable.
+01:16:09.795 -> Motor monitoring continues using
+01:16:09.795 -> current + external temperature +
+01:16:09.795 -> humidity + operating history.
+01:16:09.795 -> ================================================
+01:16:11.301 -> 
+01:16:11.301 -> ================================================
+01:16:11.301 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:11.301 -> ------------------------------------------------
+01:16:11.301 -> Valid MPU samples : 0
+01:16:11.301 -> MPU errors        : 100
+01:16:11.301 -> 
+01:16:11.301 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:11.301 -> VIRTUAL SENSOR      : ACTIVE
+01:16:11.301 -> 
+01:16:11.301 -> Estimated winding temperature: 31.47 C
+01:16:11.301 -> Virtual sensor confidence    : 92 %
+01:16:11.301 -> System health                 : 90 %
+01:16:11.301 -> Condition: SAFE - continued operation
+01:16:11.348 -> 
+01:16:11.348 -> Explainability:
+01:16:11.348 -> MPU data unavailable.
+01:16:11.348 -> Motor monitoring continues using
+01:16:11.348 -> current + external temperature +
+01:16:11.348 -> humidity + operating history.
+01:16:11.348 -> ================================================
+01:16:12.855 -> 
+01:16:12.855 -> ================================================
+01:16:12.855 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:12.855 -> ------------------------------------------------
+01:16:12.855 -> Valid MPU samples : 0
+01:16:12.855 -> MPU errors        : 100
+01:16:12.902 -> 
+01:16:12.902 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:12.902 -> VIRTUAL SENSOR      : ACTIVE
+01:16:12.902 -> 
+01:16:12.902 -> Estimated winding temperature: 30.53 C
+01:16:12.902 -> Virtual sensor confidence    : 92 %
+01:16:12.902 -> System health                 : 90 %
+01:16:12.902 -> Condition: SAFE - continued operation
+01:16:12.902 -> 
+01:16:12.902 -> Explainability:
+01:16:12.902 -> MPU data unavailable.
+01:16:12.902 -> Motor monitoring continues using
+01:16:12.902 -> current + external temperature +
+01:16:12.902 -> humidity + operating history.
+01:16:12.902 -> ================================================
+01:16:14.406 -> 
+01:16:14.406 -> ================================================
+01:16:14.406 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:14.406 -> ------------------------------------------------
+01:16:14.406 -> Valid MPU samples : 0
+01:16:14.406 -> MPU errors        : 100
+01:16:14.406 -> 
+01:16:14.406 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:14.406 -> VIRTUAL SENSOR      : ACTIVE
+01:16:14.453 -> 
+01:16:14.453 -> Estimated winding temperature: 29.88 C
+01:16:14.453 -> Virtual sensor confidence    : 92 %
+01:16:14.453 -> System health                 : 90 %
+01:16:14.453 -> Condition: SAFE - continued operation
+01:16:14.453 -> 
+01:16:14.453 -> Explainability:
+01:16:14.453 -> MPU data unavailable.
+01:16:14.453 -> Motor monitoring continues using
+01:16:14.453 -> current + external temperature +
+01:16:14.453 -> humidity + operating history.
+01:16:14.453 -> ================================================
+01:16:16.004 -> 
+01:16:16.004 -> ================================================
+01:16:16.004 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:16.004 -> ------------------------------------------------
+01:16:16.004 -> Valid MPU samples : 0
+01:16:16.004 -> MPU errors        : 100
+01:16:16.004 -> 
+01:16:16.004 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:16.004 -> VIRTUAL SENSOR      : ACTIVE
+01:16:16.004 -> 
+01:16:16.004 -> Estimated winding temperature: 31.58 C
+01:16:16.004 -> Virtual sensor confidence    : 92 %
+01:16:16.004 -> System health                 : 90 %
+01:16:16.004 -> Condition: SAFE - continued operation
+01:16:16.004 -> 
+01:16:16.004 -> Explainability:
+01:16:16.004 -> MPU data unavailable.
+01:16:16.004 -> Motor monitoring continues using
+01:16:16.004 -> current + external temperature +
+01:16:16.004 -> humidity + operating history.
+01:16:16.004 -> ================================================
+01:16:17.505 -> 
+01:16:17.505 -> ================================================
+01:16:17.553 -> ⚠ MPU6050 SENSOR FAILURE
+01:16:17.553 -> ------------------------------------------------
+01:16:17.553 -> Valid MPU samples : 0
+01:16:17.553 -> MPU errors        : 100
+01:16:17.553 -> 
+01:16:17.553 -> REAL VIBRATION SENSOR: OFFLINE
+01:16:17.553 -> VIRTUAL SENSOR      : ACTIVE
+01:16:17.553 -> 
+01:16:17.553 -> Estimated winding temperature: 26.97 C
+01:16:17.553 -> Virtual sensor confidence    : 92 %
+01:16:17.553 -> System health                 : 90 %
+01:16:17.553 -> Condition: SAFE - continued operation
+01:16:17.553 -> 
+01:16:17.553 -> Explainability:
+01:16:17.553 -> MPU data unavailable.
+01:16:17.553 -> Motor monitoring continues using
+01:16:17.553 -> current + external temperature +
+01:16:17.553 -> humidity + operating history.
